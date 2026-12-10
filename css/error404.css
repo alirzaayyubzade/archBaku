@@ -1,0 +1,47 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+
+
+
+
+body {
+    font-family: "Roboto", 'Times New Roman', Times, serif;
+}
+
+.error {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 80px auto;
+    height: 500px;
+
+    .sehifeye-qayit {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 238px;
+        height: 55px;
+        gap: 10px;
+        padding: 20px;
+        border: 1px solid;
+        border-color: rgba(1, 107, 56, 1);
+
+        a {
+            color: rgba(1, 107, 56, 1);
+        }
+    }
+}
+
+
+.error>img {
+    width: 675px;
+    height: 339px;
+}
